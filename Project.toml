@@ -1,0 +1,7 @@
+name = "MyPackage"
+uuid = "05048253-73df-4d0c-850a-29346c2ea052"
+authors = ["Nada Braham <nada.braham@etu.ec-lyon.fr>"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.11"
